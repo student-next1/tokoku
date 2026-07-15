@@ -6,6 +6,19 @@
     <title>Document</title>
 </head>
 <body>
+    @extends('layout.app')
+    @section('judul', 'Produk')
+    Detail Produk
+    @section('konten')
     <h1>produk {{$id}}</h1>
+    <p>
+        Kategori :
+
+        {{$produk['kategori']}}
+    </p>
+    <p>
+        {{$produk['deskripsi']}}
+    </p>
+    @endsection
 </body>
 </html>

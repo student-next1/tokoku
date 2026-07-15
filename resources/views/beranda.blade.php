@@ -6,6 +6,14 @@
     <title>Document</title>
 </head>
 <body>
+    @extends('layout.app')
+    @section('judul', 'Beranda')
+    @section('konten')
     <h1>Beranda</h1>
+
+    @foreach($Produk as $item)
+        <x-kartu-produk :produk="$item" />
+    @endforeach
+    @endsection
 </body>
 </html>

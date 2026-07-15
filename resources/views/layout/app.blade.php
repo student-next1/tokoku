@@ -6,14 +6,11 @@
     <title>@yield('judul')</title>
 </head>
 <body>
-    <section>
+
         @include('partials.navbar')
-    </section>
-    <section>
+    <main>
         @yield('konten')
-    </section>
-    <section>
+    </main>
         @include('partials.footer')
-    </section>
 </body>
 </html>
